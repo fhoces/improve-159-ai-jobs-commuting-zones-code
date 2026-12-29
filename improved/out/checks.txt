@@ -1,0 +1,40 @@
+Checks, study 159 (28 December 2026). Part A on real public files; part B on made-up files only.
+
+PART A: from O*NET Hot Technologies to the AI-related occupations (frozen reading: occupations as 6-digit SOC 2018)
+release 27.3 (primary); 27.2 and 28.0 give the same counts (the 27.3 and 28.0 Technology Skills files are identical)
+PASS  Hot Technology titles: 157 against 157 (paper p.11)
+FAIL  Table C3 titles found in O*NET: 53 against 54 (the title printed as "Amazon Simple Storage Service S4" is not among the Hot Technology names of releases 27.2, 27.3 and 28.0; "...S3" is printed too)
+FAIL  occupations with at least one Table C3 title in demand: 59 against 82 (paper p.11)
+FAIL  occupations with at least two: 45 against 61 (82 - 21, paper p.11)
+INFO  of these, linked to a CIP code of footnote 8: 23 (not printed)
+PASS  Table 1 titles matched to SOC 2018 codes: 19 of 19
+PASS  Table 1 occupations passing both stated filters: 19 of 19
+INFO  passing both filters but not in Table 1 (the role screen, no stated rule): Computer and Information Systems Managers; Information Security Analysts; Actuaries; Computer Science Teachers, Postsecondary
+DIAGNOSTIC (written after the miss): counted on O*NET-SOC 8-digit codes, the three releases give 82, 61 and 21 dropped, the paper's three numbers. Along that path the 61 codes are 45 six-digit occupations, the same 23 pass the CIP filter, and the same 19 and 4 result. out/diagnostics_a.txt.
+
+PART B: the CZ chain, our code on made-up files (test/make_fake.py; tests test/run_tests.py, output out/tests.txt)
+Made-up files as revised at the second check (shared PUMAs with allocation factors below 1, CZs across state lines,
+persons at work in institutional group quarters).
+PASS  panel rows 1444 against 1444
+PASS  AIado, AIexp, dLP and weights equal the design in every CZ and decade (largest gaps below 1e-15)
+PASS  log population and share 65+ of 2000, recomputed by separate code (gap 0)
+PASS  state of each CZ equals the design's (0 rows differ)
+PASS  2SLS slope -1.691219021 against closed form -1.691219021 (closed form clusters by the design's state)
+PASS  2SLS s.e. 0.08192414986 against closed form 0.08192414986 (clusters by state)
+PASS  first-stage F 208.0602108 against closed form 208.0602108
+PASS  2SLS slope -1.691 within 3 s.e. of the designed -1.6
+PASS  OLS slope -1.148 farther than 3 s.e. from -1.6 (the made-up confounder is real)
+Planted errors, each caught: no person weights; eq. (12) denominator at the start of each decade; PUMA merged without its state;
+1980 shares divided by national employment; unpaid family workers counted as employed; no regression weights; clusters by CZ.
+Added at the second check, each caught: the state of a CZ taken from its smallest county; instrument shares from the 2000 persons
+instead of CBP 1980; CBP cells without an industry group kept in the share denominator; the PUMA allocation factor ignored;
+persons in institutional group quarters counted as employed.
+Not errors, reported apart: regression weights from 2000 population in both decades (a reading of "initial-period share",
+slope -1.692); no age limit (cannot bind on files where no one under 16 is at work).
+Second check, own code written from log/frozen.txt before reading ours: slope -1.691246 (s.e. 0.081936) on these files, and
+-1.565061 (s.e. 0.075874) on the first made-up files where ours gave -1.565361 (s.e. 0.075964); every variable equal except the
+routine share, where the two codes place the boundary occupation of the top tercile differently.
+
+MAIN NUMBER: Table 3 column (8), -1.594 (s.e. 0.377). Not computed: the person files (IPUMS, sign-in), robot exposure (IFR, sold) and
+the China shock for these decades are not available here. Our code never ran on the authors' data.
+Clean copy (mktemp -d): every output file identical.

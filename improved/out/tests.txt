@@ -1,0 +1,29 @@
+PASS  rows of the panel = 1444: 1444 against 1444
+PASS  AIado equals the design, largest gap: 1.172022548e-16 against 0
+PASS  AIexp equals the design, largest gap: 1.023486851e-16 against 0
+PASS  dLP equals the design, largest gap: 3.365363543e-16 against 0
+PASS  weight equals the design, largest gap: 9.974659987e-17 against 0
+PASS  log population 2000, separate code, largest gap: 0 against 0
+PASS  share 65+ 2000, separate code, largest gap: 0 against 0
+PASS  state of each CZ equals the design, rows that differ: 0 against 0
+PASS  2SLS slope = closed form: -1.691219021 against -1.691219021
+PASS  2SLS s.e. = closed form (clusters by state): 0.08192414986 against 0.08192414986
+PASS  first-stage F = closed form: 208.0602108 against 208.0602108
+PASS  2SLS slope within 3 s.e. of the designed slope: -1.691219021 against -1.6
+PASS  OLS slope farther than 3 s.e. from the designed slope (confounder present): -1.148301226 against -1.6
+made-up run: slope -1.6912 (s.e. 0.0819), F 208.1
+PASS  planted error caught: no person weights (AIado equals the design, largest gap)
+PASS  planted error caught: denominator of eq. (12) at the start of each decade (AIado equals the design, largest gap)
+PASS  planted error caught: PUMA merged without its state (AIado equals the design, largest gap)
+PASS  planted error caught: 1980 shares divided by national employment (AIexp equals the design, largest gap)
+PASS  planted error caught: unpaid family workers counted as employed (AIado equals the design, largest gap)
+PASS  planted error caught: no regression weights (2SLS slope = closed form)
+PASS  planted error caught: clusters by CZ instead of state (2SLS s.e. = closed form (clusters by state))
+PASS  planted error caught: second check: CZ state from its smallest county (state of each CZ equals the design, rows that differ)
+PASS  planted error caught: second check: instrument shares from the 2000 persons instead of CBP 1980 (AIexp equals the design, largest gap)
+PASS  planted error caught: second check: CBP cells without an industry group kept in the share denominator (AIexp equals the design, largest gap)
+PASS  planted error caught: second check: PUMA allocation factor ignored (AIexp equals the design, largest gap)
+PASS  planted error caught: second check: institutional group quarters counted as employed (AIado equals the design, largest gap)
+INFO  no age limit for employment (cannot bind: no person under 16 is at work in the files, as in IPUMS, where employment status is not recorded below 16): slope -1.6912 (s.e. 0.0819); checks against the start-of-decade design that differ: 0
+INFO  alternative reading, not an error: regression weights from 2000 population in both decades: slope -1.6917 (s.e. 0.0811); checks against the start-of-decade design that differ: 4
+ALL PASS

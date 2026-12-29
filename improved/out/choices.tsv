@@ -1,0 +1,26 @@
+choice	setting	default	alternative	place in the paper
+O*NET release	onet_primary_release	27.3	27.2, 28.0 (same counts)	p.11, release not named
+occupation level for the 82 and 61 counts	(frozen)	6-digit SOC 2018	O*NET 8-digit codes (diagnostic; gives 82 and 61)	p.11 "defined according to the 2018 version of the SOC"
+title matching of Table C3 to O*NET	(code)	exact, case and spaces ignored	none	Table C3
+"in demand"	(code)	In Demand = Y at the row of the software	Hot Technology only (diagnostic: 215 occupations)	p.11
+at least two software	(code)	distinct Table C3 titles in demand	none	p.11
+CIP filter	(code)	SOC linked to any CIP code of footnote 8 in the NCES CIP 2020 to SOC 2018 file	none	p.11 and fn 8
+role screen	none	not coded; occupations it removes are listed	none	p.11, no stated rule
+samples	years	Census 2000; ACS 2007-2011; ACS 2017-2021	ACS 2017-2019 (paper's robustness)	p.9
+PUMA to CZ	puma_crosswalk, puma_key	Autor-Dorn files; key STATEFIP*10000+PUMA	none	p.9 fn 4
+employed	employed_def	EMPSTAT = 1, aged 16+, not unpaid family worker, not institutional GQ	WKSWORK1 > 0 (worked last year; closer to the words and to Autor and Dorn 2013, which the paper cites here)	p.9 "employed over the previous year"
+population	pop_excl_inst	all persons	without institutional group quarters	not stated
+SOC revisions	soc_split	a code linked to several SOC 2018 codes gives weight by share	full weight to each	p.11, BLS tables, mapping not printed
+eq. (12) denominator	ado_denominator_year	2000 for both decades	start of decade (planted error)	eq. (12) p.12
+eq. (14) shift denominator	shift_denominator_year	2000	start of decade	eq. (14) p.15
+CBP 1980 industries	cbp_unmapped, industry_key_cbp	cells without a group dropped before shares; key file not printed	keep them in the CZ total	p.15, 188 industries, aggregation not printed
+1980 shares	share_normalise	CZ total	national total (planted error)	eq. (14)
+timing of controls	controls_timing	start of each decade	2000 for both	p.14 "initial characteristics"
+college	college_educ_min	EDUC 10 (four years of college) or more	none	p.14
+routine share	routine_from_year, routine_tercile_weight	2000 Census, top tercile of RTI by hours; occupations strictly above the RTI value at two thirds of national hours (the boundary occupation is out)	by persons; boundary occupation in	p.14 fn 13
+China shock and robots	cz_shocks.csv	input by CZ and decade, not rebuilt	none	p.14 fn 14
+regression weights	weight_base	population share at the start of each decade	2000 population	Table 3 note
+clusters	cluster	state of the CZ's county with most 1980 CBP employment	CZ (planted error)	p.22, Table 3 note
+small-sample factor	small_sample	G/(G-1)(N-1)/(N-K)	none	not stated
+first-stage F	(code)	squared clustered t of the instrument (one instrument)	none	Table 3 "Kleibergen-Paap F"
+CZ with no manufacturing employment	(code)	female and light shares of manufacturing set to 0 (every missing control is set to 0)	leave the CZ out	not stated

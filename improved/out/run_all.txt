@@ -1,0 +1,25 @@
+[A 27_3 primary] Hot Technology titles: 157 (paper p.11: 157)
+[A 27_3 primary] Table C3 titles found among them: 53 of 54; missing: ['Amazon Simple Storage Service S4']
+[A 27_3 primary] occupations with at least one C3 title in demand: 59 (paper p.11: 82)
+[A 27_3 primary] occupations with at least two: 45 (paper p.11: 82 - 21 = 61)
+[A 27_3 primary] of these, linked to a CIP code of footnote 8: 23 (not printed)
+[A 27_3 primary] Table 1 titles matched to a SOC 2018 code: 19 of 19; unmatched: []
+[A 27_3 primary] Table 1 occupations passing filter 1: 19; passing filters 1 and CIP: 19 of 19; not passing: []
+[A 27_3 primary] passing filters 1 and CIP but not in Table 1 (removed by the unstated role screen): ['11-3021 Computer and Information Systems Managers', '15-1212 Information Security Analysts', '15-2011 Actuaries', '25-1021 Computer Science Teachers, Postsecondary']
+[A 27_2 sensitivity] Hot Technology titles: 157 (paper p.11: 157)
+[A 27_2 sensitivity] Table C3 titles found among them: 53 of 54; missing: ['Amazon Simple Storage Service S4']
+[A 27_2 sensitivity] occupations with at least one C3 title in demand: 59 (paper p.11: 82)
+[A 27_2 sensitivity] occupations with at least two: 45 (paper p.11: 82 - 21 = 61)
+[A 27_2 sensitivity] of these, linked to a CIP code of footnote 8: 23 (not printed)
+[A 27_2 sensitivity] Table 1 titles matched to a SOC 2018 code: 19 of 19; unmatched: []
+[A 27_2 sensitivity] Table 1 occupations passing filter 1: 19; passing filters 1 and CIP: 19 of 19; not passing: []
+[A 27_2 sensitivity] passing filters 1 and CIP but not in Table 1 (removed by the unstated role screen): ['11-3021 Computer and Information Systems Managers', '15-1212 Information Security Analysts', '15-2011 Actuaries', '25-1021 Computer Science Teachers, Postsecondary']
+[A 28_0 sensitivity] Hot Technology titles: 157 (paper p.11: 157)
+[A 28_0 sensitivity] Table C3 titles found among them: 53 of 54; missing: ['Amazon Simple Storage Service S4']
+[A 28_0 sensitivity] occupations with at least one C3 title in demand: 59 (paper p.11: 82)
+[A 28_0 sensitivity] occupations with at least two: 45 (paper p.11: 82 - 21 = 61)
+[A 28_0 sensitivity] of these, linked to a CIP code of footnote 8: 23 (not printed)
+[A 28_0 sensitivity] Table 1 titles matched to a SOC 2018 code: 19 of 19; unmatched: []
+[A 28_0 sensitivity] Table 1 occupations passing filter 1: 19; passing filters 1 and CIP: 19 of 19; not passing: []
+[A 28_0 sensitivity] passing filters 1 and CIP but not in Table 1 (removed by the unstated role screen): ['11-3021 Computer and Information Systems Managers', '15-1212 Information Security Analysts', '15-2011 Actuaries', '25-1021 Computer Science Teachers, Postsecondary']
+[B made-up] 2SLS beta -1.6912 (s.e. 0.0819), first stage 0.971, F 208.1, N 1444, clusters 49; rows in {'2000': 92687, '2010': 92168, '2020': 98060}; CBP rows without a group dropped 722

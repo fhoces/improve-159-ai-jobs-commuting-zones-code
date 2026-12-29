@@ -1,0 +1,7 @@
+diagnostic 27_3: 8-digit path: 61 codes pass filter 1 = 45 SOC 6-digit; CIP-linked 23; Table 1 inside 19 of 19; extra: ['11-3021 Computer and Information Systems Managers', '15-1212 Information Security Analysts', '15-2011 Actuaries', '25-1021 Computer Science Teachers, Postsecondary']
+diagnostic 27_2: 8-digit path: 61 codes pass filter 1 = 45 SOC 6-digit; CIP-linked 23; Table 1 inside 19 of 19; extra: ['11-3021 Computer and Information Systems Managers', '15-1212 Information Security Analysts', '15-2011 Actuaries', '25-1021 Computer Science Teachers, Postsecondary']
+diagnostic 28_0: 8-digit path: 61 codes pass filter 1 = 45 SOC 6-digit; CIP-linked 23; Table 1 inside 19 of 19; extra: ['11-3021 Computer and Information Systems Managers', '15-1212 Information Security Analysts', '15-2011 Actuaries', '25-1021 Computer Science Teachers, Postsecondary']
+diagnostic 27_3: level 6-digit, in-demand required True: at least one 59, at least two 45, dropped by filter 1 14 (paper 82, 61, 21)
+diagnostic 27_3: level 6-digit, in-demand required False: at least one 215, at least two 145, dropped by filter 1 70 (paper 82, 61, 21)
+diagnostic 27_3: level 8-digit, in-demand required True: at least one 82, at least two 61, dropped by filter 1 21 (paper 82, 61, 21)
+diagnostic 27_3: level 8-digit, in-demand required False: at least one 277, at least two 193, dropped by filter 1 84 (paper 82, 61, 21)

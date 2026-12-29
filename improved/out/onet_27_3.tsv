@@ -1,0 +1,60 @@
+soc2018	title	n_c3_in_demand	pass_two	pass_cip	in_table1
+11-3021	Computer and Information Systems Managers	5	1	1	0
+11-3031	Financial Managers	1	0	0	0
+11-9041	Architectural and Engineering Managers	5	1	0	0
+13-1081	Logisticians	1	0	0	0
+13-1111	Management Analysts	2	1	0	0
+13-1161	Market Research Analysts and Marketing Specialists	2	1	0	0
+13-2041	Credit Analysts	1	0	0	0
+13-2051	Financial and Investment Analysts	1	0	0	0
+13-2054	Financial Risk Specialists	2	1	0	0
+13-2099	Financial Specialists, All Other	4	1	0	0
+15-1211	Computer Systems Analysts	7	1	1	1
+15-1212	Information Security Analysts	7	1	1	0
+15-1221	Computer and Information Research Scientists	13	1	1	1
+15-1231	Computer Network Support Specialists	3	1	1	1
+15-1232	Computer User Support Specialists	2	1	1	1
+15-1241	Computer Network Architects	6	1	1	1
+15-1242	Database Administrators	18	1	1	1
+15-1243	Database Architects	20	1	1	1
+15-1244	Network and Computer Systems Administrators	7	1	1	1
+15-1251	Computer Programmers	7	1	1	1
+15-1252	Software Developers	25	1	1	1
+15-1253	Software Quality Assurance Analysts and Testers	10	1	1	1
+15-1254	Web Developers	19	1	1	1
+15-1255	Web and Digital Interface Designers	2	1	1	1
+15-1299	Computer Occupations, All Other	37	1	1	1
+15-2011	Actuaries	2	1	1	0
+15-2021	Mathematicians	5	1	1	1
+15-2031	Operations Research Analysts	2	1	1	1
+15-2041	Statisticians	4	1	1	1
+15-2051	Data Scientists	13	1	1	1
+17-1011	Architects, Except Landscape and Naval	1	0	0	0
+17-2011	Aerospace Engineers	3	1	0	0
+17-2031	Bioengineers and Biomedical Engineers	2	1	0	0
+17-2061	Computer Hardware Engineers	4	1	0	0
+17-2071	Electrical Engineers	3	1	0	0
+17-2072	Electronics Engineers, Except Computer	3	1	0	0
+17-2112	Industrial Engineers	16	1	0	0
+17-2141	Mechanical Engineers	8	1	0	0
+17-2199	Engineers, All Other	7	1	0	0
+17-3012	Electrical and Electronics Drafters	1	0	0	0
+19-1029	Biological Scientists, All Other	11	1	0	0
+19-1041	Epidemiologists	1	0	0	0
+19-2011	Astronomers	1	0	0	0
+19-2012	Physicists	2	1	0	0
+19-2041	Environmental Scientists and Specialists, Including Health	1	0	0	0
+19-2043	Hydrologists	1	0	0	0
+19-2099	Physical Scientists, All Other	3	1	0	0
+19-3011	Economists	2	1	0	0
+19-4061	Social Science Research Assistants	6	1	0	0
+19-4099	Life, Physical, and Social Science Technicians, All Other	2	1	0	0
+25-1021	Computer Science Teachers, Postsecondary	3	1	1	0
+27-1013	Fine Artists, Including Painters, Sculptors, and Illustrators	1	0	0	0
+27-1014	Special Effects Artists and Animators	1	0	0	0
+27-1021	Commercial and Industrial Designers	1	0	0	0
+33-3021	Detectives and Criminal Investigators	2	1	0	0
+41-9031	Sales Engineers	6	1	0	0
+43-9111	Statistical Assistants	3	1	1	1
+47-4011	Construction and Building Inspectors	1	0	0	0
+51-8011	Nuclear Power Reactor Operators	2	1	0	0
