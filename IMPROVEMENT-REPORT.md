@@ -5,8 +5,8 @@
 | Study | Artificial Intelligence and Jobs: Evidence from US Commuting Zones |
 | Authors | Alessandra Bonfiglioli, Rosario Crinò, Gino Gancia and Ioannis Papadakis, 2024 |
 | Version used | The manuscript of February 2024 for the 79th Economic Policy Panel (https://www.economic-policy.org/wp-content/uploads/2024/03/EcPol-2023-213.R1_Proof_hi_Bonfiglioli_et_al.pdf). The article appeared in Economic Policy 40(121), 2025. |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code from the paper, one step run on public files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code from the paper, one step run on public files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5 (build and a second check by a separate agent), under the census project's improvement protocol |
 | Cost | 7.41 dollars at API list prices: 3.53 for the searches, the code and its checks and 3.88 for the second check and this repository |
